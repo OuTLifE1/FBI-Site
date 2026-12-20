@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<title>FBI | Equipment Request</title>
+<meta name="claude:search" content="موقع رسمي داخل لعبة تقمص أدوار (RP) لقطاع FBI. شاشة دخول بشعار القطاع وتحقق بصمة وجه ثم صفحات: من نحن، المعدات، المركبات، الطائرات المطلوبة. يدعم العربية والإنجليزية. بطابع استخباراتي سري.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&family=Barlow+Condensed:wght@600;700&family=IBM+Plex+Sans:wght@400;500&display=swap">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700&family=Share+Tech+Mono&display=swap">
+</head>
+<body>
+<div id="s1" class="stage on">
+<img class="srv" src="assets/server-logo.png" alt="">
+<div class="topline"><span>Classified network — authorized personnel only</span><span id="clk1"></span></div>
+<div class="gcard">
+<img class="seal" src="assets/logo.png" alt="FBI">
+<h1 class="fbi">FBI</h1>
+<div class="gn">FEDERAL BUREAU OF INVESTIGATION</div>
+<div class="gs">SECURITY • INTEGRITY • JUSTICE</div>
+<button class="go" id="enter">INITIATE ACCESS</button>
+</div>
+<div class="gwarn"><svg viewBox="0 0 24 24"><path d="M12 2 1 21h22L12 2zm1 15h-2v-2h2v2zm0-4h-2V9h2v4z"/></svg><span>UNAUTHORIZED ACCESS IS A CRIMINAL OFFENSE — ALL ACTIVITY IS MONITORED</span></div>
+<div class="gline"></div>
+<div class="dev"><b>DEV BY SAADEX</b><span><svg viewBox="0 0 24 24"><path d="M20.3 4.4A19.7 19.7 0 0 0 15.4 3l-.2.5a18 18 0 0 0-6.4 0L8.6 3a19.7 19.7 0 0 0-4.9 1.4C.6 9 0 13.5.3 18a19.9 19.9 0 0 0 6 3l1.3-2.1c-.7-.2-1.4-.6-2-1l.5-.4a14 14 0 0 0 11.8 0l.5.4c-.6.4-1.300.8-2 1l1.300 2.100a19.900 19.900 0 0 0 6-3c.4-5.200-.700-9.700-3.400-13.600zM8.500 15.300c-1.100 0-2-1-2-2.200s.9-2.200 2-2.200 2 1 2 2.200-.9 2.200-2 2.200zm7 0c-1.100 0-2-1-2-2.200s.9-2.200 2-2.200 2 1 2 2.200-.9 2.200-2 2.200z"/></svg>| Discord : <em>0j.e</em></span></div>
+</div>
+<div id="s2" class="stage">
+<img class="srv" src="assets/server-logo.png" alt="">
+<div class="shead"><img class="seal sm" src="assets/logo.png" alt="FBI"><h1 class="fbi sm">FBI</h1><div class="sub">Federal Bureau of Investigation</div></div>
+<div class="hud"><i class="corner c1"></i><i class="corner c2"></i><i class="corner c3"></i><i class="corner c4"></i>
+<img class="head" src="assets/head.webp" alt=""><div class="beam" id="beam"></div></div>
+<p class="stt"><span class="a">جاري التعرف عليك...</span><span class="e">Identifying you...</span></p>
+<div class="pbar"><i id="bar"></i></div><div class="pct" id="pct">0%</div>
+</div>
+<div id="s3" class="stage">
+<img class="srv" src="assets/server-logo.png" alt="">
+<div class="shead"><img class="seal sm" src="assets/logo.png" alt="FBI"><h1 class="fbi sm">FBI</h1><div class="sub">Federal Bureau of Investigation</div></div>
+<div class="okc"><svg viewBox="0 0 100 100" fill="none"><circle cx="50" cy="50" r="44" stroke="#cfd8ee" stroke-width="3"/><path class="ch" d="M30 52l14 14 27-30" stroke="#e8edf8" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+<p class="stt"><span class="a">تم التعرف على الهوية</span><span class="e">Identity recognized</span></p>
+<div class="stt2"><span class="a">مرحباً بك في بوابة FBI</span><span class="e">Welcome to the FBI portal</span></div>
+<div class="gstar">★</div>
+</div>
+
+<div id="site" class="hide">
+<aside class="side"><img class="lo" src="assets/logo.png" alt="FBI">
+<nav class="nav" id="tabs">
+<button class="nb on" data-p="about"><svg viewBox="0 0 24 24"><path d="M12 2 4 5v6c0 5 3.400 9.400 8 11 4.600-1.600 8-6 8-11V5l-8-3zm0 5a2.500 2.500 0 1 1 0 5 2.500 2.500 0 0 1 0-5zm0 12c-2-.7-3.700-2.300-4.600-4.300C8.300 13.500 10.300 13 12 13s3.700.5 4.600 1.700C15.700 16.700 14 18.300 12 19z"/></svg><span class="a">من نحن</span><span class="e">About</span></button>
+<button class="nb" data-p="ranks"><svg viewBox="0 0 24 24"><path d="M7 3h10v4H7zM4 10h16v4H4zM1 17h22v4H1z"/></svg><span class="a">الرتب</span><span class="e">Ranks</span></button>
+<button class="nb" data-p="me"><svg viewBox="0 0 24 24"><path d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8zm0 2c-4 0-8 2-8 5v2h16v-2c0-3-4-5-8-5z"/></svg><span class="a">عني</span><span class="e">About Me</span></button>
+<button class="nb" data-p="equip"><svg viewBox="0 0 24 24"><path d="M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8zm-1-6v3.100A7 7 0 0 0 5.100 11H2v2h3.100A7 7 0 0 0 11 18.900V22h2v-3.100a7 7 0 0 0 5.900-5.900H22v-2h-3.100A7 7 0 0 0 13 5.100V2h-2zm1 5a5 5 0 1 1 0 10 5 5 0 0 1 0-10z"/></svg><span class="a">المعدات</span><span class="e">Equipment</span></button>
+<button class="nb" data-p="members"><svg viewBox="0 0 24 24"><path d="M16 11a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM8 11a3 3 0 1 0 0-6 3 3 0 0 0 0 6zm0 2c-2.7 0-8 1.3-8 4v2h16v-2c0-2.7-5.3-4-8-4zm8 0c-.3 0-.6 0-1 .1 1.2.9 2 2 2 3.9v2h6v-2c0-2.7-5.3-4-7-4z"/></svg><span class="a">الأعضاء</span><span class="e">Members</span></button>
+<button class="nb" data-p="devices"><svg viewBox="0 0 24 24"><path d="M9 2v2H7a2 2 0 0 0-2 2v2H3v2h2v4H3v2h2v2a2 2 0 0 0 2 2h2v2h2v-2h4v2h2v-2h2a2 2 0 0 0 2-2v-2h2v-2h-2v-4h2V8h-2V6a2 2 0 0 0-2-2h-2V2h-2v2h-4V2H9zM7 6h10v12H7V6zm3 3v6h4V9h-4z"/></svg><span class="a">الأجهزة</span><span class="e">Devices</span></button>
+</nav>
+<div class="sb"><button id="lang" title="Language">AR</button>
+<button id="adm" title="Admin"><svg viewBox="0 0 24 24"><path d="M12 2 4 5v6c0 5 3.400 9.400 8 11 4.600-1.600 8-6 8-11V5l-8-3zm-1 14-3.500-3.500 1.400-1.400L11 13.200l4.100-4.100 1.400 1.400L11 16z"/></svg></button>
+<button id="out" title="Logout"><svg viewBox="0 0 24 24"><path d="M10 3H4v18h6v-2H6V5h4V3zm7 4-1.400 1.400L18.200 11H9v2h9.200l-2.600 2.600L17 17l5-5-5-5z"/></svg></button></div>
+</aside>
+<header class="top"><div class="t"><svg id="ti" viewBox="0 0 24 24"></svg><span id="tt"></span></div><div class="st"><img class="srvl" src="assets/server-logo.png" alt=""><i></i><span>ONLINE</span><span id="clk"></span></div></header>
+<main>
+<div class="pg on" id="about">
+<h1><span class="a">من نحن؟</span><span class="e">About Us</span></h1>
+<p class="lead"><span class="a">مكتب التحقيقات الفيدرالي · FBI</span><span class="e">Federal Bureau of Investigation · FBI</span></p>
+<p><span class="a">يُعد مكتب التحقيقات الفيدرالي (FBI) إحدى الجهات الاتحادية المعنية بحفظ الأمن والاستقرار، ومكافحة الجرائم بمختلف أنواعها، والتحقيق في القضايا ذات الطابع الجنائي والاتحادي.</span><span class="e">The Federal Bureau of Investigation (FBI) is a federal agency responsible for safeguarding security and stability, combating crime of every kind, and investigating criminal and federal cases.</span></p>
+<p><span class="a">نعمل وفق منظومة أمنية منظمة تقوم على الانضباط والاحترافية والعدالة، ونسعى إلى حماية المجتمع، وملاحقة الخارجين عن القانون، وضمان تطبيق الأنظمة والتشريعات المعمول بها.</span><span class="e">We operate within an organized security framework built on discipline, professionalism and justice. We protect society, pursue those who break the law, and ensure that governing regulations and legislation are enforced.</span></p>
+<div class="cols cards">
+<div><h2><span class="a">رؤيتنا</span><span class="e">Our Vision</span></h2><p><span class="a">أن نكون الجهة الاتحادية الأعلى كفاءة واحترافية، وأن نرسّخ مفهوم العدالة وسيادة القانون، من خلال قيادة أمنية موحدة ومنظومة عمل قائمة على النزاهة والانضباط.</span><span class="e">To be the most capable and professional federal agency, upholding justice and the rule of law through unified security leadership and a work system founded on integrity and discipline.</span></p></div>
+<div><h2><span class="a">رسالتنا</span><span class="e">Our Mission</span></h2><p><span class="a">حماية أمن الدولة ومؤسساتها، ومكافحة الجريمة المنظمة، والإشراف على التحقيقات الاتحادية، ورفع مستوى التنسيق بين مختلف الجهات الأمنية والعسكرية.</span><span class="e">To protect the security of the state and its institutions, combat organized crime, oversee federal investigations, and raise coordination among the security and military bodies.</span></p></div>
+</div>
+<h2><span class="a">القيادة</span><span class="e">Leadership</span></h2>
+<div class="dir"><p><span class="a">يتولى مدير مكتب التحقيقات الفيدرالي (FBI) المسؤولية القيادية العليا والإشراف الكامل والمباشر على جميع القطاعات والجهات الفيدرالية ومنتسبيها، ويُعد صاحب السلطة والقرار الأعلى في المنظومة الفيدرالية، والمسؤول الأول عن إدارتها وتنظيمها وتوجيه قياداتها، واعتماد القرارات والتعيينات والترقيات، ومتابعة سير العمل، وضمان الالتزام بالتعليمات والأنظمة المعتمدة. وتخضع جميع القيادات والرتب والمنتسبين للفيدرال لإشرافه وسلطته الإدارية والعسكرية.</span><span class="e">The Director of the FBI holds the highest leadership responsibility and full, direct oversight of all federal sectors, bodies and their personnel. The Director is the supreme authority and decision-maker of the federal system and bears first responsibility for its management, organization and direction of its leaders; approves decisions, appointments and promotions; follows the progress of work; and ensures compliance with approved instructions and regulations. All leaders, ranks and members of the Bureau fall under the Director's administrative and military authority.</span></p></div>
+<p style="margin-top:16px"><span class="a">يتبع القطاع عدة أقسام تحت إشراف مسؤول القطاع، وتجهيزها بالمعدات المطلوبة شرط لاستمرار عملها.</span><span class="e">The sector includes several divisions under the sector head's supervision. Equipping them is required for their operations to continue.</span></p>
+</div>
+
+<div class="pg" id="ranks">
+<h1><span class="a">سلم الرتب</span><span class="e">Rank Ladder</span></h1><p class="lead"><span class="a">التسلسل القيادي من الأعلى إلى الأدنى.</span><span class="e">Chain of command, from highest to lowest.</span></p>
+<div class="group hv"><h3><span class="a">القيادة العليا</span><span class="e">Executive Command</span></h3>
+<div class="rk top" style="--i:0"><i>1</i><div><b>Director</b><span class="a">المدير</span></div></div>
+<div class="rk" style="--i:1"><i>2</i><div><b>Deputy Director</b><span class="a">نائب المدير</span></div></div>
+<div class="rk" style="--i:2"><i>3</i><div><b>Associate Deputy Director</b><span class="a">نائب المدير المشارك</span></div></div>
+<div class="rk" style="--i:3"><i>4</i><div><b>Executive Assistant</b><span class="a">المساعد التنفيذي</span></div></div>
+<div class="rk" style="--i:4"><i>5</i><div><b>Deputy Assistant Director</b><span class="a">نائب المدير المساعد</span></div></div>
+</div>
+<div class="group"><h3><span class="a">القيادة الميدانية</span><span class="e">Field Command</span></h3>
+<div class="rk" style="--i:0"><i>6</i><div><b>Special Agent in Charge — SAC</b><span class="a">العميل الخاص المسؤول</span></div></div>
+<div class="rk" style="--i:1"><i>7</i><div><b>Assistant Special Agent in Charge — ASAC</b><span class="a">مساعد العميل الخاص المسؤول</span></div></div>
+<div class="rk" style="--i:2"><i>8</i><div><b>Supervisory Special Agent — SSA</b><span class="a">العميل الخاص المشرف</span></div></div>
+<div class="rk" style="--i:3"><i>9</i><div><b>Senior Special Agent</b><span class="a">كبير العملاء الخاصين</span></div></div>
+<div class="rk" style="--i:4"><i>10</i><div><b>Special Agent</b><span class="a">العميل الخاص</span></div></div>
+</div>
+</div>
+
+<div class="pg" id="me">
+<h1><span class="a">تعريف عن نفسي</span><span class="e">About Me</span></h1>
+<div class="card">
+<p><span class="a">أنا قائد عسكري أمتلك خبرة واسعة في المجال الأمني والعسكري، وتقلّدت خلال مسيرتي عدة مناصب قيادية، كان أبرزها تولّي قيادة قوات SWAT، حيث أشرفت على إدارة الأفراد والعمليات الأمنية، وتحملت مسؤولية حفظ الأمن وفرض الانضباط.</span><span class="e">I am a military commander with extensive experience in the security and military field. Throughout my career I have held several leadership positions, most notably commanding the SWAT forces, where I oversaw personnel and security operations and bore responsibility for maintaining security and enforcing discipline.</span></p>
+<p><span class="a">خلال فترة خدمتي، واجهت واحدة من أخطر الأزمات الأمنية، بعدما كُشفت خيانة من بعض القيادات العليا بالتعاون مع الجانب الروسي، في محاولة لشن حرب وزعزعة استقرار القطاعات الأمنية. لم أقف مكتوف الأيدي أمام تلك المؤامرة، بل تولّيت إدارة الموقف، وقمت بإفشال مخططهم، وانتهى الأمر بإسقاط جميع المتورطين ومحاسبتهم، وإعادة الاستقرار إلى المؤسسة.</span><span class="e">During my service I faced one of the gravest security crises, when treason was exposed among some senior leaders who were cooperating with the Russian side in an attempt to start a war and destabilize the security sectors. I did not stand idle before that conspiracy. I took charge of the situation and foiled their plan, ending with the downfall and accountability of everyone involved and the restoration of stability to the institution.</span></p>
+<p><span class="a">واليوم أعود لتسلّم منصب قيادي رفيع المستوى، بصلاحيات ومسؤوليات أوسع، تشمل:</span><span class="e">Today I return to take up a high-level leadership post, with wider powers and responsibilities, including:</span></p>
+<ul class="ul">
+<li><span class="a">الإشراف العام على جميع القوات الفدرالية.</span><span class="e">General oversight of all federal forces.</span></li>
+<li><span class="a">المسؤولية الكاملة عن قطاع FBI.</span><span class="e">Full responsibility for the FBI sector.</span></li>
+<li><span class="a">متابعة القيادات والإدارات التابعة للقطاعات الفدرالية.</span><span class="e">Following up on the leaders and departments of the federal sectors.</span></li>
+<li><span class="a">تنظيم الهيكل القيادي ورفع مستوى الانضباط والاحترافية.</span><span class="e">Organizing the command structure and raising discipline and professionalism.</span></li>
+<li><span class="a">الإشراف على الملفات الأمنية والاستخباراتية الحساسة.</span><span class="e">Overseeing sensitive security and intelligence files.</span></li>
+<li><span class="a">ضمان التنسيق بين القطاعات الأمنية والعسكرية.</span><span class="e">Ensuring coordination between the security and military sectors.</span></li>
+<li><span class="a">محاسبة المقصرين ومواجهة أي تجاوزات أو خيانات داخل المؤسسة.</span><span class="e">Holding the negligent accountable and confronting any violations or treason within the institution.</span></li>
+</ul>
+</div>
+<div class="card dir"><p><span class="a">رسالتي واضحة: المناصب ليست مجرد ألقاب، بل مسؤوليات تُثبت بالأفعال. لا أبحث عن السلطة لمجرد السلطة، بل أسعى إلى بناء مؤسسة قوية، منضبطة، لا تهزّها الخلافات ولا تخترقها المصالح الشخصية.</span><span class="e">My message is clear: positions are not mere titles, they are responsibilities proven through action. I do not seek power for its own sake; I seek to build a strong, disciplined institution that disputes cannot shake and personal interests cannot penetrate.</span></p><p><span class="a">لقد تولّيت قيادة SWAT، وواجهت الخيانة، وأفشلت الحرب، واليوم أتولى مسؤولية أكبر؛ مسؤولية الفدراليين وقطاع FBI بالكامل.</span><span class="e">I commanded SWAT, I faced treason, I foiled the war, and today I take on a greater responsibility: the federals and the FBI sector in full.</span></p></div>
+<p class="quote"><span class="a">الهيبة تُكتسب بالمواقف، والقيادة تُثبت وقت الأزمات، والتاريخ لا يُكتب بالألقاب</span><span class="e">Prestige is earned through stands, leadership is proven in crises, and history is not written with titles.</span></p>
+</div>
+
+<div class="pg" id="equip">
+<h1><span class="a">المعدات المطلوبة</span><span class="e">Required Equipment</span></h1>
+<p class="lead"><span class="a">«العدد المُناسب» يحدده المعتمدون.</span><span class="e">“Suitable quantity” is set by the approving authority.</span></p>
+<div class="group hv"><h3><span class="a">أسلحة ثقيلة</span><span class="e">Heavy Weapons</span></h3>
+<div class="item"><img src="assets/shotgun.webp" alt=""><div><b>Assault Shotgun</b></div><div class="qty">5</div></div>
+<div class="item"><img src="assets/carbine.webp" alt=""><div><b>Carbine Rifle Mk II</b></div><div class="qty t"><span class="a">العدد المُناسب</span><span class="e">Suitable quantity</span></div></div>
+<div class="item"><img src="assets/sniper.webp" alt=""><div><b>Heavy Sniper Mk II</b></div><div class="qty t"><span class="a">العدد المُناسب</span><span class="e">Suitable quantity</span></div></div>
+<div class="item"><img src="assets/homing-launcher.webp" alt=""><div><b>Homing Launcher</b></div><div class="qty">2</div></div>
+</div>
+<div class="group"><h3><span class="a">المسدسات</span><span class="e">Pistols</span></h3>
+<div class="item"><img src="assets/wm29.webp" alt=""><div><b>WM 29 Pistol</b></div><div class="qty">20</div></div>
+<div class="item"><img src="assets/pistol-50.webp" alt=""><div><b>Pistol .50</b></div><div class="qty">15</div></div>
+<div class="item"><img src="assets/pistol-mk2.webp" alt=""><div><b>Pistol Mk II</b></div><div class="qty">30</div></div>
+<div class="item"><img src="assets/heavy-pistol.webp" alt=""><div><b>Heavy Pistol</b></div><div class="qty">20</div></div>
+</div>
+<div class="group hv"><h3><span class="a">الطائرات</span><span class="e">Aircraft</span></h3>
+<div class="item"><img class="v" src="assets/annihilator-stealth.webp" alt=""><div><b>Western Company Annihilator Stealth</b></div><div class="qty">5</div></div>
+<div class="item"><img class="v" src="assets/fh1-hunter.webp" alt=""><div><b>FH-1 Hunter</b></div><div class="qty t"><span class="a">العدد المُناسب</span><span class="e">Suitable quantity</span></div></div>
+<div class="item"><img class="v" src="assets/buzzard.webp" alt=""><div><b>Nagasaki Buzzard Attack Chopper</b></div><div class="qty">5</div></div>
+<div class="item"><img class="v" src="assets/f160-raiju.webp" alt=""><div><b>Mammoth F-160 Raiju</b><span class="a">3 قطع فقط</span><span class="e">3 units only</span></div><div class="qty">3</div></div>
+</div>
+<div class="warn"><b><span class="a">تنويه!</span><span class="e">Notice!</span></b> <span class="a">جميع المعدات الثقيلة لن تُستخدم إلا في حالات الحرب أو المهام الخاصة التي تتطلب المعدة المحددة.</span><span class="e">All heavy equipment will be used only in wartime or on special missions that require the specific item.</span></div>
+</div>
+
+<div class="pg" id="members">
+<h1><span class="a">أعضاء القطاع</span><span class="e">Sector Members</span></h1><p class="lead"><span class="a">بيانات الأعضاء المصرّح بعرضها فقط.</span><span class="e">Only members cleared for display are shown.</span></p>
+<div class="card mem"><div class="av"><svg viewBox="0 0 24 24"><path d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8zm0 2c-4 0-8 2-8 5v2h16v-2c0-3-4-5-8-5z"/></svg></div><div><b class="nm">MarK VlaDimiR</b><span class="role"><span class="a">المدير الفيدرالي</span><span class="e">Federal Director</span></span><div class="dob"><span class="a">تاريخ الميلاد:</span><span class="e">Date of birth:</span> <em>23/12/1989</em></div></div></div>
+<div class="card cls"><div class="bars"><i></i><i></i><i></i></div><div class="stamp2"><span class="a">عالي السرية</span><span class="e">TOP SECRET</span></div><p><span class="a">بقية الأعضاء: بيانات عالية السرية ولا يُسمح بعرضها.</span><span class="e">All other members: highly classified, not cleared for display.</span></p></div>
+</div>
+
+<div class="pg" id="devices">
+<h1><span class="a">الأجهزة السرية</span><span class="e">Covert Devices</span></h1><p class="lead"><span class="a">أجهزة استخباراتية ومراقبة. اضغط «نسخ الجهاز» لنسخ اسمه.</span><span class="e">Intelligence and surveillance devices. Tap “Copy Device” to copy its name.</span></p>
+<div class="dgrid">
+<div class="dv"><div class="dvi"><img src="assets/device-interceptor.webp" alt=""></div><div class="dvb"><h3><span class="a">جهاز اعتراض وتحليل الموجات اللاسلكية</span><span class="e">Signal Interceptor</span></h3><small class="a mono">Signal Interceptor</small><p><span class="a">جهاز متطور لاعتراض وتحليل الموجات اللاسلكية مثل الاتصالات والراديو والإشارات المشفرة.</span><span class="e">An advanced device for intercepting and analyzing wireless signals such as communications, radio and encrypted transmissions.</span></p><ul class="ft"><li><span class="a">اعتراض وتحليل الإشارات</span><span class="e">Intercepts and analyzes signals</span></li><li><span class="a">عرض الترددات والموجات</span><span class="e">Displays frequencies and waveforms</span></li><li><span class="a">تحديد مصدر الإشارة</span><span class="e">Locates the signal source</span></li></ul><button class="cp" data-copy="Signal Interceptor"><svg viewBox="0 0 24 24"><path d="M16 1H4a2 2 0 0 0-2 2v14h2V3h12V1zm3 4H8a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2zm0 16H8V7h11v14z"/></svg><span class="a">نسخ الجهاز</span><span class="e">Copy Device</span></button></div></div>
+<div class="dv"><div class="dvi"><img src="assets/device-jammer.webp" alt=""></div><div class="dvb"><h3><span class="a">جهاز التشويش على الموجات والاتصالات</span><span class="e">Signal Jammer</span></h3><small class="a mono">Signal Jammer</small><p><span class="a">جهاز يقوم بالتشويش على الموجات اللاسلكية والاتصالات مثل الهواتف وأجهزة الاتصال.</span><span class="e">A device that jams wireless signals and communications such as phones and radios.</span></p><ul class="ft"><li><span class="a">تعطيل الاتصالات</span><span class="e">Disables communications</span></li><li><span class="a">تشويش GPS</span><span class="e">Jams GPS</span></li><li><span class="a">منع استقبال الإشارات</span><span class="e">Blocks signal reception</span></li></ul><button class="cp" data-copy="Signal Jammer"><svg viewBox="0 0 24 24"><path d="M16 1H4a2 2 0 0 0-2 2v14h2V3h12V1zm3 4H8a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2zm0 16H8V7h11v14z"/></svg><span class="a">نسخ الجهاز</span><span class="e">Copy Device</span></button></div></div>
+<div class="dv"><div class="dvi"><img src="assets/device-audio-bug.webp" alt=""></div><div class="dvb"><h3><span class="a">جهاز التنصت الصوتي المصغر</span><span class="e">Miniature Audio Bug</span></h3><small class="a mono">Miniature Audio Bug</small><p><span class="a">جهاز صغير الحجم للتنصت على المحادثات في الأماكن المستهدفة.</span><span class="e">A tiny device for eavesdropping on conversations in targeted locations.</span></p><ul class="ft"><li><span class="a">تصميم صغير جداً</span><span class="e">Very small design</span></li><li><span class="a">جودة صوت عالية</span><span class="e">High audio quality</span></li><li><span class="a">عمر بطارية طويل</span><span class="e">Long battery life</span></li></ul><button class="cp" data-copy="Miniature Audio Bug"><svg viewBox="0 0 24 24"><path d="M16 1H4a2 2 0 0 0-2 2v14h2V3h12V1zm3 4H8a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2zm0 16H8V7h11v14z"/></svg><span class="a">نسخ الجهاز</span><span class="e">Copy Device</span></button></div></div>
+<div class="dv"><div class="dvi"><img src="assets/device-gps.webp" alt=""></div><div class="dvb"><h3><span class="a">جهاز التتبع وتحديد المواقع</span><span class="e">GPS Tracker</span></h3><small class="a mono">GPS Tracker</small><p><span class="a">جهاز لتتبع المواقع وتحديد موقع الأفراد أو المركبات في الوقت الحقيقي.</span><span class="e">A device for tracking the real-time location of people or vehicles.</span></p><ul class="ft"><li><span class="a">تحديد دقيق للموقع</span><span class="e">Precise location</span></li><li><span class="a">متابعة مباشرة</span><span class="e">Live tracking</span></li><li><span class="a">تنبيهات فورية</span><span class="e">Instant alerts</span></li></ul><button class="cp" data-copy="GPS Tracker"><svg viewBox="0 0 24 24"><path d="M16 1H4a2 2 0 0 0-2 2v14h2V3h12V1zm3 4H8a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2zm0 16H8V7h11v14z"/></svg><span class="a">نسخ الجهاز</span><span class="e">Copy Device</span></button></div></div>
+<div class="dv"><div class="dvi"><img src="assets/device-recorder.webp" alt=""></div><div class="dvb"><h3><span class="a">جهاز التسجيل الصوتي الاستخباراتي</span><span class="e">Intelligence Voice Recorder</span></h3><small class="a mono">Intelligence Voice Recorder</small><p><span class="a">جهاز لتسجيل المحادثات والمقاطع الصوتية بجودة عالية وبشكل سري.</span><span class="e">A device for recording conversations and audio clips in high quality, covertly.</span></p><ul class="ft"><li><span class="a">تسجيل بجودة عالية</span><span class="e">High-quality recording</span></li><li><span class="a">تشغيل سهل وسريع</span><span class="e">Quick and easy to operate</span></li><li><span class="a">حفظ الملفات بأمان</span><span class="e">Files stored securely</span></li></ul><button class="cp" data-copy="Intelligence Voice Recorder"><svg viewBox="0 0 24 24"><path d="M16 1H4a2 2 0 0 0-2 2v14h2V3h12V1zm3 4H8a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2zm0 16H8V7h11v14z"/></svg><span class="a">نسخ الجهاز</span><span class="e">Copy Device</span></button></div></div>
+<div class="dv"><div class="dvi"><img src="assets/device-fingerprint.webp" alt=""></div><div class="dvb"><h3><span class="a">جهاز قارئ البصمات البيومتري</span><span class="e">Biometric Fingerprint Scanner</span></h3><small class="a mono">Biometric Fingerprint Scanner</small><p><span class="a">جهاز لقراءة وتحليل بصمات الأصابع والتحقق من الهوية.</span><span class="e">A device for reading and analyzing fingerprints and verifying identity.</span></p><ul class="ft"><li><span class="a">كفاءة عالية في القراءة</span><span class="e">High read accuracy</span></li><li><span class="a">سريع وموثوق</span><span class="e">Fast and reliable</span></li><li><span class="a">يدعم عدة بصمات</span><span class="e">Supports multiple prints</span></li></ul><button class="cp" data-copy="Biometric Fingerprint Scanner"><svg viewBox="0 0 24 24"><path d="M16 1H4a2 2 0 0 0-2 2v14h2V3h12V1zm3 4H8a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2zm0 16H8V7h11v14z"/></svg><span class="a">نسخ الجهاز</span><span class="e">Copy Device</span></button></div></div>
+<div class="dv"><div class="dvi"><img src="assets/device-detector.webp" alt=""></div><div class="dvb"><h3><span class="a">جهاز كشف وتعقب أجهزة التنصت</span><span class="e">Electronic Bug Detector</span></h3><small class="a mono">Electronic Bug Detector</small><p><span class="a">جهاز متقدم لكشف وتعقب أجهزة التنصت والتجسس المخفية في البيئة المحيطة.</span><span class="e">An advanced device for detecting and tracing hidden bugs and spy devices in the surroundings.</span></p><ul class="ft"><li><span class="a">كشف الأجهزة المخفية</span><span class="e">Detects hidden devices</span></li><li><span class="a">تحديد موقعها</span><span class="e">Pinpoints their location</span></li><li><span class="a">تنبيه فوري</span><span class="e">Instant alert</span></li></ul><button class="cp" data-copy="Electronic Bug Detector"><svg viewBox="0 0 24 24"><path d="M16 1H4a2 2 0 0 0-2 2v14h2V3h12V1zm3 4H8a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2zm0 16H8V7h11v14z"/></svg><span class="a">نسخ الجهاز</span><span class="e">Copy Device</span></button></div></div>
+</div>
+<div class="sign"><small><span class="a">صدر من</span><span class="e">Issued by</span></small>
+<h3><span class="a">المدير الفيدرالي</span><span class="e">Federal Director</span></h3>
+<img src="assets/signature.png" alt=""></div>
+</div>
+
+</main>
+<div class="toast hide" id="toast"></div>
+<div class="pop hide" id="pop"><b>ADMIN</b><br><span class="a">المدير الفيدرالي — صلاحيات كاملة</span><span class="e">Federal Director — full clearance</span></div>
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>
